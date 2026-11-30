@@ -15,7 +15,7 @@ export const person = {
   domain: "lyton.me",
   url: "https://lyton.me",
   email: "lytoooon@gmail.com",
-  phone: "+260 779527753",
+  phone: "+260 950835682",
   github: "https://github.com/lytoooon",
   // The CV is generated at /cv from this file, projects.ts and cv.ts.
   cvPath: "/cv",
